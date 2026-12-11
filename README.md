@@ -1,4 +1,4 @@
-# Electricity Billing System (Project 41 · Government · Beginner)
+# Electricity Billing System
 
 A menu-driven console application for an electricity board office: register consumers,
 record monthly meter readings, generate slab-based bills, collect payments (Cash/UPI/Card),
