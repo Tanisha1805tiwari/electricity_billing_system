@@ -70,8 +70,3 @@ without its bill being marked paid. Try paying a bill with a wrong amount to see
 | Commercial | 0–200: 7.00 · 200+: 8.50 (minimum bill ₹500) | ₹150 | 10% |
 
 Example: domestic, 145 units → 100×3 + 45×4.5 = 502.50, + 5% duty 25.13, + 50 = **₹577.62**.
-
-## Team
-- Member 1 – 
-- Member 2 – 
-- Member 3 – 
